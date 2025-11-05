@@ -1,0 +1,135 @@
+# ============================================
+# Dependencias
+# ============================================
+# node_modules contiene todas las dependencias instaladas
+# No deben subirse al repositorio porque se pueden reinstalar con npm install
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============================================
+# Archivos de Build
+# ============================================
+# Los archivos compilados se generan automáticamente y no deben versionarse
+dist/
+build/
+*.local
+
+# ============================================
+# Archivos de Entorno
+# ============================================
+# Variables de entorno pueden contener información sensible
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ============================================
+# Logs
+# ============================================
+# Archivos de log generados por diferentes herramientas
+logs/
+*.log
+
+# ============================================
+# Sistema Operativo
+# ============================================
+# Archivos generados por el sistema operativo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Editores e IDEs
+# ============================================
+# Archivos de configuración de editores
+
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# IntelliJ IDEA / WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================
+# Coverage y Testing
+# ============================================
+# Reportes de cobertura de código
+coverage/
+*.lcov
+.nyc_output/
+
+# ============================================
+# Temporal
+# ============================================
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
+
+# ============================================
+# Module Federation
+# ============================================
+# Archivos generados por Module Federation (si se generan en dist)
+# Normalmente están en dist/, pero por si acaso
+*.remoteEntry.js.map
+*.remoteEntry.js.LICENSE.txt
+
